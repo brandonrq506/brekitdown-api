@@ -48,7 +48,7 @@ defmodule Brekitdown.MixProject do
   defp deps do
     [
       {:bandit, "~> 1.5"},
-      {:bcrypt_elixir, "~> 3.0"},
+      {:bcrypt_elixir, "~> 4.0"},
       {:cors_plug, "~> 3.0"},
       {:dns_cluster, "~> 0.3.0"},
       {:ecto_sql, "~> 3.13"},
